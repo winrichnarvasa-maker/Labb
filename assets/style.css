@@ -1,0 +1,594 @@
+/*landing page styles*/
+
+:root {
+    --primary-purple: #4B0082; /* Deep purple from your text/buttons */
+    --light-purple: #9d72ff;
+    --glass-bg: rgba(255, 255, 255, 0.8);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+/* Floating Navigation Bar */
+.glass-nav {
+    margin-top: 20px;
+    width: 600px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border-radius: 50px;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: var(--primary-purple);
+}
+
+.nav-links a, .login-link {
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+    font-size: 0.9rem;
+}
+
+.btn-signup {
+    background-color: var(--primary-purple);
+    color: white;
+    padding: 8px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+/* Hero Section */
+.hero {
+    margin-top: 150px;
+    text-align: center;
+    max-width: 600px;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: var(--primary-purple);
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.btn-get-started {
+    background-color: var(--primary-purple);
+    color: white;
+    padding: 15px 40px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(75, 0, 130, 0.3);
+}
+
+/* Dashboard page styling */
+.container {
+    width: min(1200px, 100%);
+    min-height: 100vh;
+    padding: 40px 24px 60px;
+    background: linear-gradient(180deg, #f6f2ff 0%, #ffffff 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 36px;
+}
+
+.brand {
+    flex: 0 0 auto;
+}
+
+.app-title {
+    margin: 0;
+    font-size: 2rem;
+    letter-spacing: 0.02em;
+    color: #2f065b;
+}
+
+.navbar {
+    flex: 1 1 auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(75, 0, 130, 0.12);
+    border-radius: 999px;
+    padding: 12px 18px;
+    box-shadow: 0 22px 50px rgba(75, 0, 130, 0.08);
+}
+
+.navlink {
+    color: #4b0082;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 999px;
+    font-weight: 700;
+    transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.navlink:hover,
+.navlink.active {
+    background: rgba(75, 0, 130, 0.14);
+    color: #1b004a;
+    transform: translateY(-1px);
+}
+
+.navlink.logout {
+    background: #4b0082;
+    color: white;
+    box-shadow: 0 10px 24px rgba(75, 0, 130, 0.16);
+}
+
+.navlink.logout:hover {
+    background: #3a006c;
+}
+
+.logout-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 120px;
+    padding: 12px 24px;
+    background: #4b0082;
+    color: white;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    box-shadow: 0 14px 30px rgba(75, 0, 130, 0.18);
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.logout-btn:hover {
+    background: #3a006c;
+    transform: translateY(-1px);
+}
+
+.main-section {
+    width: 100%;
+    max-width: 1200px;
+}
+
+.hero-block {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.page-title {
+    margin: 0;
+    font-size: clamp(2.4rem, 2.8vw, 3.5rem);
+    color: #26104f;
+}
+
+.page-subtitle {
+    margin: 16px auto 0;
+    color: #5a3f91;
+    max-width: 640px;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 30px;
+    border: 1px solid rgba(75, 0, 130, 0.1);
+    padding: 32px 28px;
+    box-shadow: 0 28px 60px rgba(75, 0, 130, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 18px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 34px 70px rgba(75, 0, 130, 0.14);
+}
+
+.card-icon {
+    width: 74px;
+    height: 74px;
+    border-radius: 22px;
+    display: grid;
+    place-items: center;
+    font-size: 2rem;
+    background: rgba(75, 0, 130, 0.1);
+    color: #4b0082;
+}
+
+.card-title {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #2f065b;
+}
+
+.card-copy {
+    margin: 0;
+    color: #5f4a88;
+    line-height: 1.8;
+    font-size: 0.98rem;
+}
+
+.card-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #4b0082 0%, #6f2eec 100%);
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(75, 0, 130, 0.2);
+}
+
+.grid-container,
+.list-container,
+.posts-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+    margin-top: 24px;
+}
+
+.product-card,
+.user-card,
+.post-card {
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 28px;
+    padding: 28px;
+    box-shadow: 0 24px 50px rgba(75, 0, 130, 0.08);
+    border: 1px solid rgba(75, 0, 130, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover,
+.user-card:hover,
+.post-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 28px 60px rgba(75, 0, 130, 0.12);
+}
+
+.product-title,
+.user-name,
+.post-title {
+    margin: 0 0 12px;
+    font-size: 1.3rem;
+    color: #2f065b;
+}
+
+.product-price,
+.product-category,
+.product-stock,
+.user-email,
+.user-age,
+.post-body,
+.post-reactions {
+    margin: 8px 0;
+    color: #5f4a88;
+    line-height: 1.7;
+}
+
+.post-body {
+    min-height: 86px;
+}
+
+.btn.view-cart-btn {
+    display: inline-flex;
+    margin-top: 12px;
+    padding: 12px 20px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #4b0082 0%, #6f2eec 100%);
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn.view-cart-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(75, 0, 130, 0.18);
+}
+
+.cart-summary,
+.cart-items {
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(75, 0, 130, 0.1);
+    border-radius: 28px;
+    padding: 28px;
+    box-shadow: 0 24px 50px rgba(75, 0, 130, 0.08);
+    margin-top: 24px;
+}
+
+.cart-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+    align-items: center;
+}
+
+.cart-summary p,
+.cart-item p {
+    margin: 0;
+    color: #5f4a88;
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+.cart-summary p {
+    font-weight: 700;
+    color: #2f065b;
+}
+
+.cart-items {
+    display: grid;
+    gap: 16px;
+}
+
+.cart-item {
+    background: rgba(245, 241, 255, 0.95);
+    border-radius: 22px;
+    padding: 20px;
+    border: 1px solid rgba(75, 0, 130, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cart-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 38px rgba(75, 0, 130, 0.1);
+}
+
+.item-title {
+    margin: 0 0 10px;
+    font-size: 1.2rem;
+    color: #2f065b;
+}
+
+.item-qty,
+.item-price {
+    margin: 6px 0;
+    color: #5f4a88;
+}
+
+@media (max-width: 760px) {
+    .header {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .logout-btn {
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 760px) {
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Decorative Background Shapes */
+.shape {
+    position: absolute;
+    z-index: 0;
+    opacity: 0.5;
+    border: 2px solid var(--light-purple);
+}
+
+.circle-1 {
+    width: 80px; height: 80px;
+    border-radius: 50%;
+    top: 200px; left: 15%;
+}
+
+.circle-2 {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    bottom: 300px; right: 25%;
+}
+
+.bottom-glow {
+    position: fixed;
+    bottom: -200px;
+    width: 100%;
+    height: 400px;
+    background: radial-gradient(circle, rgba(157,114,255,0.2) 0%, rgba(255,255,255,0) 70%);
+    z-index: -1;
+}
+
+
+/* Auth Pages Specific Styling */
+.auth-page {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #ffffff 0%, #f3eaff 100%);
+    overflow: hidden;
+}
+
+.auth-container {
+    z-index: 2;
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(75, 0, 130, 0.1);
+    text-align: center;
+}
+
+.auth-title {
+    color: var(--primary-purple);
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+.auth-subtitle {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+}
+
+/* Form Elements */
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--primary-purple);
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid rgba(75, 0, 130, 0.2);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.8);
+    transition: 0.3s;
+    box-sizing: border-box; /* Crucial for width */
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--primary-purple);
+    box-shadow: 0 0 0 4px rgba(75, 0, 130, 0.1);
+}
+
+.btn-auth {
+    width: 100%;
+    background: var(--primary-purple);
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.btn-auth:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(75, 0, 130, 0.3);
+}
+
+.auth-footer {
+    margin-top: 25px;
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.auth-footer a {
+    color: var(--primary-purple);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+
+/* Base container for all input fields */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+    margin-bottom: 20px;
+    width: 100%; /* Ensures the group takes up the full card width */
+}
+
+/* Label styling to match Figma purple */
+.input-group label {
+    color: #4b0082; 
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+/* The actual Input Boxes */
+.input-group input {
+    width: 100%; /* This aligns both Full Name and Email to the same length */
+    padding: 12px 20px;
+    border-radius: 15px; /* Matches your rounded Figma corners */
+    font-size: 1rem;
+    color: #666;
+    background: #ffffff;
+    box-sizing: border-box; /* Crucial: keeps padding from pushing the box wider than 100% */
+    border: 1px solid #e0d5f5; /* Light purple border */
+    transition: all 0.3s ease;
+}
+
+/* Specific border for the 'Full Name' field if you want it to stand out like your image */
+.input-short {
+    border: 2px solid #5a189a !important; 
+}
+
+/* Focus state: when the user clicks into any box */
+.input-group input:focus {
+    outline: none;
+    border-color: #5a189a;
+    box-shadow: 0 0 8px rgba(90, 24, 154, 0.1);
+}
+
+
